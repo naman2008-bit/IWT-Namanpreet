@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .a {
+            /* height: 200px; */
+            /* width: 400px; */
+            background-color: blueviolet;
+            border: 3px solid pink;
+            display: flex;
+            /* flex-direction: row-reverse; */
+            /* justify-content: center; */
+            /* flex-wrap: wrap; */
+            /* flex-flow: row-reverse wrap; */
+        }
+
+        .b {
+            background-color: coral;
+            border: 3px solid plum;
+            height: 100px;
+            width: 100px;
+        }
+        .c{flex-shrink: 4;}
+        .d{flex-grow: 2;}
+    </style>
+</head>
+
+
+<body>
+    <div class="a">
+        <div class="b">1</div>
+        <div class="b c">2</div>
+        <div class="b d">3</div>
+        <div class="b">4</div>
+        <div class="b">5</div>
+    </div>
+</body>
+
+</html>

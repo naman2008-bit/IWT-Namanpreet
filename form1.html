@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Email Validation Form</title>
+</head>
+<body>
+  <h2>Enter Your Email</h2>
+  <form>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" 
+           required
+           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+           title="Please enter a valid email address (e.g. user@example.com)">
+    <br><br>
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>

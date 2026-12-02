@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z-Index Demo</title>
+    <style>
+        .d {
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+            position: absolute;
+        }
+
+        .a {
+            background-color: blue;
+            top: 60px;
+            left: 40px;
+            z-index: 1;
+        }
+
+        .b {
+            background-color: pink;
+            top: 100px;
+            left: 100px;
+            z-index: 3;
+        }
+
+        .c {
+            background-color: green;
+            left: 160px;
+            top: 140px;
+            z-index: 2;
+        }
+        .e {
+            background-color: orange;
+            left: 40px;
+            top: 140px;
+            z-index: -1;
+        }
+        .f {
+            background-color: plum;
+            left: 160px;
+            top: 60px;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="d a">1</div>
+    <div class="d b">2</div>
+    <div class="d c">3</div>
+    <div class="d e">4</div>
+    <div class="d f">5</div>
+</body>
+</html>

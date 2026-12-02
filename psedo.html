@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Style the first letter */
+p::first-letter {
+  font-size: 30px;
+  color: red;
+}
+
+/* Style the first line */
+p::first-line {
+  font-weight: bold;
+  color: blue;
+}
+
+/* Add content before */
+h1::before {
+  content: "👉 ";
+  color: green;
+}
+
+/* Add content after */
+h1::after {
+  content: " 🎉";
+  color: orange;
+}
+</style>
+</head>
+<body>
+
+<h1>Welcome</h1>
+<p>This is a demo paragraph showing how pseudo-elements work in CSS. Notice the first letter and first line styling.</p>
+
+</body>
+</html>

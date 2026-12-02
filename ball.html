@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lightblue;
+            display: flex;
+            height: 100vh;
+        }
+        .ball{
+            width: 60px;
+            height: 60px;
+            background-color: red;
+            border-radius: 50%;
+            animation: bounce 10s infinite;
+        }
+
+        @keyframes bounce {
+            0%{
+                position: relative;
+                top: 0px;
+                left: 0px;
+            }
+            20%{
+                position: relative;
+                top: 500px;
+                left: 200px;
+            }
+           40%{
+                position: relative;
+                top: 0px;
+                left: 400px;
+            }
+           60%{
+                position: relative;
+                top: 500px;
+                left: 600px;
+            }
+            80%{
+                position: relative;
+                top: 0px;
+                left: 800px;
+            }
+            100%{
+                position: relative;
+                top: 250px;
+                left: 500px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="ball"> </div>
+</body>
+</html>
