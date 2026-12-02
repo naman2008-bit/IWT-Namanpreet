@@ -5,77 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
-<body>
+<body >
+    <h1 style="text-align: center;">Application Form</h1>
+    <br>
+    <br>
     <form action="/action_page.php" method="get">
-        <label for="fname">First Name : </label>
-        <input type="text" id="fname" name="firstname" maxlength="10" required value="NAME" readonly>
-        <br>
-        <br>
-        <label for="lname">Last Name : </label>
-        <input type="text" id="lname" name="lastname">
-        <br>
-        <br>
-        <label >User ID</label>
-        <input type="text">
-        <br>
-        <br>
-        <label >Password</label>
-        <input type="password">
-        <br>
-        <br> 
-        <label >Description</label><br>
-        <textarea rows="5" cols="50" >Enter Text Here ... </textarea>
-        <br>
-        <br>
-        <input type="checkbox" value="on">C++
-        <br>
-        <input type="checkbox" value="on">C#
-        <br>
-        <input type="checkbox" value="on">JAVA
-        <br>
-        <br>
-        <select name="dropdown">
-            <option>JAVA</option>
-            <option>C++</option>
-            <option selected>IWT</option>
-        </select>
-        <br>
-        <br>
-        <input type="file" name="fileuploading">
-        <br>
-        <br>
-        <input type="radio" value="C++">C++
-        <BR>
-        <input type="radio" value="JAVA">JAVA
-        <br>
-        <br>
-        <input type="button" value="OK">
-        <br>
-        <br>
-        <input type="image" name="image button" src="flower.jpg" height="100" width="100">
-        <br>
-        <br>
-        <input type="date" name="date">
-        <br>   
-        <br>
-        <input type="time" name="time">
-        <br>
-        <br>
-        <input type="tel" name="tel">
-        <br>
-        <br>
-        <input type="range" value="20">
-        <br>
-        <br>
-        <input type="email" name="email">
-        <br>
-        <br>
-        <input type="reset" name="reset"value="reset">
-        <br>
-        <br>
-        <input type="submit" name="submit " value="submit">
-        <br>
-        <br>
+    <label >First Name : </label>
+    <input type="text"  name="firstname" placeholder="*name" >
+    <br>
+    <br>
+    <label >Last Name : </label>
+    <input type="text"  name="lastname">
+    <br>
+    <br>
+    <label >Password : </label>
+    <input type="password" name="password">
+    <br>
+    <br>
+    <label>Comments : </label>
+    <textarea rows="5" cols="50" >enter comments</textarea>
+    <br>
+    <br>
+    <label>Language : </label>
+    <input type="checkbox" value="hindi">Hindi
+    <input type="checkbox" value="english">English  
+    <input type="checkbox" value="Punjabi">Punjabi
+    <br>
+    <br>
+    <label>Gender : </label>
+    <input type="radio" name="gender" value="male">Male
+    <input type="radio" name="gender" value="female">Female
+    <br>
+    <br>
+    <label>Select Fruit : </label>
+    <select name="dropdown">
+        <option>Apple</option>
+        <option>Banana</option>
+        <option>Mango</option>
+    </select>
+    <br>
+    <br>
+    <label>Select Resume : </label>
+    <input type="file" name="resume">
+    <br>
+    <br>
+    <input type="button" value="REGISTER">
+    <input type="reset" name="reset">
+    <input type="button" value="OK"> 
     </form>
 </body>
-</html>
+</htmL>

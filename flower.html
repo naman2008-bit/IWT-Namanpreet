@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower</title>
+    <style>
+        .flower {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin: 100px auto;
+        }
+
+        .petals {
+            display: flex;
+            flex-wrap: wrap;
+            width: 200px;
+            height: 200px;
+            animation: revolve 6s linear infinite;
+        }
+
+        .petal {
+            width: 100px;
+            height: 100px;
+            background-color: hotpink;
+        }
+
+        .petal1 {
+            border-radius: 100px 100px 0 100px;
+        }
+
+        .petal2 {
+            border-radius: 100px 100px 100px 0;
+        }
+
+        .petal3 {
+            border-radius: 100px 0 100px 100px;
+        }
+
+        .petal4 {
+            border-radius: 0 100px 100px 100px;
+        }
+
+        .center {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: gold;
+        }
+
+        @keyframes revolve {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="flower">
+        <div class="petals">
+            <div class="petal petal1"></div>
+            <div class="petal petal2"></div>
+            <div class="petal petal3"></div>
+            <div class="petal petal4"></div>
+        </div>
+        <div class="center"></div>
+    </div>
+</body>
+
+</html>

@@ -1,12 +1,20 @@
 <!DOCTYPE html>
-<html ">
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+
 <body>
-    <img src="flower.jpg" 
-    height="300px" width="300px" 
-    align="right" border="15"> 
-   
+    <picture>
+        <source srcset="event.jpg" media="(max-width: 600px)">
+        <source srcset="chitkaraimage.jpg" media="(max-width: 1000px)">
+        <source srcset="flower.jpg">
+        <img src="chitkaraimage.jpg" alt="Flower">
+
+    </picture>
 </body>
+
 </html>

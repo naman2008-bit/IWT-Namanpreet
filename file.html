@@ -1,49 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>College Event</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bootstrap Layout</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+  .c1 { background-color: #cddafd; }
+  .c2 { background-color: #e2cfc4; }
+  .c3 { background-color: #fde2e4; }
+  .c4 { background-color: #5e6472; }
+  .c5 { background-color: #a9b4c2; }
+  .head { background-color: #3d405b; }
+</style>
 </head>
 <body>
-  <header>
-    <h1>Annual College Fest 2026</h1>
-    <nav>
-      <a href="#about">About</a> |
-      <a href="#gallery">Gallery</a> |
-      <a href="#media">Media</a> |
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+  <div class="container">
+    <div class="head text-white text-center p-4 mt-3">
+      <h1>My Website</h1>
+    </div>
 
-  <section id="about">
-    <h2>About the Event</h2>
-    <p>The Annual College Fest brings together students for competitions, cultural programs, and fun activities.</p>
-  </section>
+    <div class="row mt-3">
+      <div class="col-md-4 c1 p-3">
+        <h4>Column 1</h4>
+        <p>This is the first column.</p>
+      </div>
+      <div class="col-md-4 c2 p-3">
+        <h4>Column 2</h4>
+        <p>This is the second column.</p>
+      </div>
+      <div class="col-md-4 c3 p-3">
+        <h4>Column 3</h4>
+        <p>This is the third column.</p>
+      </div>
+    </div>
 
-  <section id="gallery">
-    <h2>Event Gallery</h2>
-    <img src="event1.jpg" alt="Students performing on stage" width="300">
-    <img src="event2.jpg" alt="Audience enjoying the show" width="300">
-  </section>
+    <div class="row mt-3">
+      <div class="col-sm-8 c4 text-white p-3">Main Content</div>
+      <div class="col-sm-4 c5 text-white p-3">Sidebar</div>
+    </div>
 
-  <section id="media">
-    <h2>Event Media</h2>
-    <h3>Theme Song</h3>
-    <audio controls>
-      <source src="theme-song.mp3" type="audio/mpeg">
-      Your browser does not support the audio element.
-    </audio>
-
-    <h3>Event Highlights Video</h3>
-    <video width="400" controls>
-      <source src="highlights.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
-  </section>
-
-  <footer id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="mailto:events@college.edu">events@college.edu</a></p>
-  </footer>
+    <div class="head text-white text-center p-2 mt-3">
+      Footer
+    </div>
+  </div>
 </body>
 </html>
